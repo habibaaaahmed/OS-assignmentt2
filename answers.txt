@@ -1,0 +1,13 @@
+I've reworded the explanations in a more concise style while preserving the core meaning:
+
+Exercise 1 explains the fork() system call, which creates a new child process that's an exact copy of the parent. The child gets 0 returned from fork(), while the parent gets the child's PID. A -1 return indicates failure.
+
+Exercise 2-4 demonstrate managing background processes. The & operator runs a command in the background. jobs lists current background jobs. kill sends signals to processes - common ones are SIGTERM (default, terminates process), SIGSTOP (suspends process), and SIGCONT (resumes suspended process). ps shows process states like Running (R), Sleeping (S), or Stopped (T).
+
+The Linker takes object files, resolves external references, and produces an executable. The Loader reads the executable file, loads required shared libraries, and begins execution.
+
+Exercise 5 shows compiling multiple source files. The compiler generates object files, then the linker combines them into an executable.
+
+Exercise 6 uses ldd to list the shared library dependencies for the executable: linux-vdso (virtual dynamic shared object), libc (C standard library), and the dynamic linker/loader itself which loads the other libraries.
+
+Makefiles define targets for building the project. The $CC variable is the C compiler to use. make with no target builds the default 'all' target. Other targets are 'clean' to remove build output files and 'run' to execute the program
